@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: eshwarkodavali/cart
+  imageversion: v1
+service:
+  type: ClusterIP

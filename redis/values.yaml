@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: redis
+  imageversion: "7.0"
+service:
+  type: ClusterIP

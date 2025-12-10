@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: rabbitmq
+  imageversion: "3"
+service:
+  type: ClusterIP

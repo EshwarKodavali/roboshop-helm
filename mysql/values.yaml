@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: eshwarkodavali/mysql
+  imageversion: v1
+service:
+  type: ClusterIP

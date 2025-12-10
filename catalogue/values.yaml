@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: eshwarkodavali/catalogue
+  imageversion: v1
+service:
+  type: ClusterIP

@@ -1,0 +1,5 @@
+deployment:
+  imagerepo: eshwarkodavali/frontend
+  imageversion: v1
+service:
+  type: LoadBalancer
